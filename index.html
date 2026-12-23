@@ -495,6 +495,27 @@ select.in{-webkit-appearance:none;appearance:none;padding-right:44px;background:
 .cs .ch button.on{font-weight:400}
 .cs-f .btn-d,.cs-f .btn-l{font-weight:400}
 .cs-done h4{font-weight:500}
+.ed-tabs .tl .ck,.ed-tabs button.on .ck{color:#6772F4}
+.ed-h{padding-bottom:12px}
+/* 추천설계 컬러(그라데이션)로 통일 */
+.gtx,.esub em,.dsw.on .nm,.pcard.on .nm,.eshape button.on b,.ed-hint,.cs-steps small,.dz-tools button.on span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ed-tabs .tl{gap:4px}
+.tck{width:16px;height:16px;border-radius:50%;background:var(--grad);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.tck .ck{width:10px;height:10px;color:#fff!important}
+.ed-tabs button:not(.on) .tck{opacity:.75}
+.bdg{background:var(--grad)}
+.ed-hint::before{background:var(--grad)}
+.ld li.now .c{border-color:#5E92D4;color:#5E92D4}
+.gring{position:relative}
+.dsw.on .sq,.pcard.on .im{box-shadow:none}
+.dsw.on .sq::after,.pcard.on .im::after,.emod button.on::after,.eshape button.on::after,.eplan button.on::after{content:"";position:absolute;pointer-events:none;padding:2px;background:var(--grad);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.dsw.on .sq::after{inset:-4px}
+.pcard.on .im::after{inset:-2px}
+.emod button,.eshape button,.eplan button{position:relative}
+.emod button.on,.eshape button.on,.eplan button.on{border-color:transparent}
+.emod button.on{border-width:1px;padding:6px}.eshape button.on{border-width:1px;padding:12px 4px 10px}.eplan button.on{border-width:1px;padding:0 16px}
+.emod button.on::after,.eshape button.on::after,.eplan button.on::after{inset:-1px}
+.pcard:hover .im,.dsw:hover .sq{outline-color:#CFE0EE}
 
 /* 지도에서 찾기 */
 .mp-b{padding-top:0!important;padding-bottom:28px!important}
@@ -557,6 +578,11 @@ select.in{-webkit-appearance:none;appearance:none;padding-right:44px;background:
 
 .mp-foot{margin:14px 0 0;text-align:center;font-size:15px;color:#888}
 #kmap{background:#F2EFE9}
+.mk.on b{background:var(--grad)}.mk.on i{border-top-color:#5E92D4}
+.pc.on .rd,.sc.on .rd,.plan .ok{background:var(--grad)}
+#dimS .pc.on .ph{outline:0}
+#dimS .pc.on .ph::after{content:"";position:absolute;inset:0;padding:2px;background:var(--grad);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.reco{color:#5E92D4}
 /* required styles */
 
 .leaflet-pane,
@@ -1490,7 +1516,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 </section>
 <!-- 2. 옵션 변경 (마이홈 분류) -->
 <section class="pp" id="ppEd">
-<div class="pp-h ed-h"><h4>주방 <span>› 옵션 변경하기</span></h4><small>L300 · 호텔 라운지 (어반다크)</small></div>
+<div class="pp-h ed-h"><h4>주방 <span>› 옵션 변경하기</span></h4></div>
 <nav class="ed-tabs" id="edTabs" aria-label="옵션 분류"></nav>
 <div class="pp-b ed-b" id="edBody"></div>
 <div class="pp-f">
@@ -1905,7 +1931,7 @@ var SHAPE_ICON=['<path d="M6 18h28" stroke-width="5"/>','<path d="M6 12h26v18" s
 var planAlt=0;
 function renderEd(){
   var el=document.getElementById('edTabs');
-  el.innerHTML=TABS.map(function(t){return '<button type="button" data-t="'+t[0]+'"'+(t[0]===tab?' class="on"':'')+'><span class="tl">'+CK+t[1]+'</span><span class="tv">'+tabVal(t[0])+'</span></button>';}).join('');
+  el.innerHTML=TABS.map(function(t){return '<button type="button" data-t="'+t[0]+'"'+(t[0]===tab?' class="on"':'')+'><span class="tl"><span class="tck">'+CK+'</span>'+t[1]+'</span><span class="tv">'+tabVal(t[0])+'</span></button>';}).join('');
   el.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){tab=b.dataset.t;renderEd();});});
   var h='';
   if(tab==='model'){
@@ -1918,7 +1944,7 @@ function renderEd(){
     h+='<div class="egrid five">'+MATS[mk].map(function(d,i){return sw(code+d[0],d[1],d[2],i===di&&mk===(up?dr.matU:dr.mat),i,mk);}).join('')+'</div>';
   }
   if(tab==='shape'){
-    h+='<div class="eshape">'+SHAPES.map(function(s,i){return '<button type="button" data-s="'+i+'"'+(i===dr.shape?' class="on"':'')+'><span class="ic"><svg width="40" height="40" viewBox="0 0 40 40" stroke="'+(i===dr.shape?'#6772F4':'#222')+'">'+SHAPE_ICON[i]+'</svg>'+(i===dr.shape?BADGE:'')+'</span><b>'+s[0]+'</b></button>';}).join('')+'</div>';
+    h+='<div class="eshape">'+SHAPES.map(function(s,i){return '<button type="button" data-s="'+i+'"'+(i===dr.shape?' class="on"':'')+'><span class="ic"><svg width="40" height="40" viewBox="0 0 40 40" stroke="'+(i===dr.shape?'#5E92D4':'#222')+'">'+SHAPE_ICON[i]+'</svg>'+(i===dr.shape?BADGE:'')+'</span><b>'+s[0]+'</b></button>';}).join('')+'</div>';
     h+='<label class="eisl"><input type="checkbox" id="edIsl"'+(dr.island?' checked':'')+'> 아일랜드 추가</label>';
     h+='<div class="ediag">'+shapeSvg(dr.shape,dr.island)+'</div><p class="enote">길이는 우리 집 평면에 맞춰 자동으로 정해져요. 정확한 치수는 실측 때 맞춰요.</p>';
   }
