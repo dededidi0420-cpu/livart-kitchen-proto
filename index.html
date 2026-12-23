@@ -463,6 +463,38 @@ select.in{-webkit-appearance:none;appearance:none;padding-right:44px;background:
 @keyframes spin{to{transform:rotate(360deg)}}
 .qrow .brk{flex-basis:100%;height:0}
 .ed-hint{margin:0 0 10px;font-size:13px;color:#5664E6;display:flex;align-items:center;gap:6px}.ed-hint::before{content:"";width:6px;height:6px;border-radius:50%;background:#6772F4;flex:none}.ed-hint[hidden]{display:none}
+/* 상담 신청 심플 */
+.cs-m{width:640px}
+.cs-h{border-bottom:1px solid #EEE;padding:22px 28px 16px}
+.cs-h b{font-size:22px;font-weight:700}
+.cs-b{padding:4px 28px 8px}
+.cs-sum{padding:14px 0 18px;border-bottom:0;gap:12px}
+.cs-sum img{width:72px;height:52px}
+.cs-sum b{font-size:15px}.cs-sum p{font-size:12.5px;color:#999;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-edit{height:32px;padding:0 10px;border:0;background:#F4F4F4;font-size:13px;color:#444}
+.cq{display:block;padding:0 0 20px;border-bottom:0}
+.ql{padding:0 0 9px;font-size:15px}
+.ql i{display:none}
+.cs .ch{gap:6px}
+.cs .ch button{height:40px;padding:0 16px;border:0;background:#F4F4F4;border-radius:20px;color:#555;font-size:14px}
+.cs .ch button.on{background:#222;color:#fff}
+.qrow .sep{background:#E5E5E5;height:18px;margin:0 4px}
+.qrow .brk{display:none}
+.qs{font-size:12px;color:#AAA}
+.qrow.f .in{height:46px;border-color:#E2E2E2}
+.qlink{font-size:12.5px;color:#888}
+.agr{padding:8px 0 4px;border-top:1px solid #F0F0F0;gap:6px}
+.agr label{font-size:13.5px;padding-top:8px}
+.cs-after{background:none;padding:6px 0 0;font-size:12.5px;color:#AAA}
+.cs-f{border-top:0;padding:12px 28px 24px}
+.cs-f .btn-l{width:120px}
+.cs-h b{font-weight:500}
+.ql{font-weight:500}
+.cs-sum b{font-weight:500}
+.cs .ch button{font-weight:400}
+.cs .ch button.on{font-weight:400}
+.cs-f .btn-d,.cs-f .btn-l{font-weight:400}
+.cs-done h4{font-weight:500}
 
 /* 지도에서 찾기 */
 .mp-b{padding-top:0!important;padding-bottom:28px!important}
@@ -1486,13 +1518,13 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <!-- 상담 신청 (팝업) -->
 <div class="cs" id="cs" hidden>
 <div class="cs-m" role="dialog" aria-modal="true" aria-labelledby="csTtl">
-<div class="cs-h"><b id="csTtl">상담 신청</b><span>5가지만 알려주시면 담당자가 연락드려요</span><button type="button" class="x" id="csBack" aria-label="닫기"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#222" stroke-width="1.8" aria-hidden="true"><path d="M5 5l12 12M17 5L5 17"/></svg></button></div>
+<div class="cs-h"><b id="csTtl">상담 신청</b><button type="button" class="x" id="csBack" aria-label="닫기"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#222" stroke-width="1.8" aria-hidden="true"><path d="M5 5l12 12M17 5L5 17"/></svg></button></div>
 <div class="cs-b" id="csForm">
 <div class="cs-sum"><img src="" id="csImg" alt="내 설계 렌더 이미지"><div><b>L300 주방 · 호텔 라운지 (어반다크)</b><p id="csSpec"></p></div><button type="button" class="cs-edit" id="csEdit">설계 수정</button></div>
-<div class="cq"><p class="ql"><i>1</i>공사 시기</p><div class="ch" data-g="when"><button type="button">1개월 내</button><button type="button" class="on">3개월 내</button><button type="button">6개월 내</button><button type="button">아직 미정</button></div></div>
-<div class="cq"><p class="ql"><i>2</i>예산대</p><div><div class="ch" data-g="budget"><button type="button">1천만 미만</button><button type="button" class="on">1~1.5천만</button><button type="button">1.5~2천만</button><button type="button">2천만 이상</button><button type="button">미정</button></div><p class="qs">정확한 견적은 실측 후 상담에서 안내드려요.</p></div></div>
-<div class="cq"><p class="ql"><i>3</i>연락 방법</p><div class="qrow"><div class="ch" data-g="way"><button type="button" class="on">카카오톡</button><button type="button">전화</button></div><span class="sep"></span><div class="ch" data-g="time"><button type="button">오전</button><button type="button">오후</button><button type="button" class="on">저녁</button></div></div></div>
-<div class="cq"><p class="ql"><i>4</i>상담 방식</p><div class="qrow"><div class="ch" data-g="how"><button type="button" class="on">현장 실측</button><button type="button">매장 방문</button><button type="button">전화 상담</button></div><span class="brk"></span><div class="ch" data-g="type"><button type="button">이대로 견적</button><button type="button" class="on">추천 받고 조율</button><button type="button">전문가에게</button></div></div></div>
+<div class="cq"><p class="ql"><i>1</i>공사는 언제쯤 생각하세요?</p><div class="ch" data-g="when"><button type="button">1개월 내</button><button type="button" class="on">3개월 내</button><button type="button">6개월 내</button><button type="button">아직 미정</button></div></div>
+<div class="cq"><p class="ql"><i>2</i>생각하는 예산대</p><div><div class="ch" data-g="budget"><button type="button">1천만 미만</button><button type="button" class="on">1~1.5천만</button><button type="button">1.5~2천만</button><button type="button">2천만 이상</button><button type="button">미정</button></div><p class="qs">정확한 견적은 실측 후 상담에서 안내드려요.</p></div></div>
+<div class="cq"><p class="ql"><i>3</i>언제, 어떻게 연락드릴까요?</p><div class="qrow"><div class="ch" data-g="way"><button type="button" class="on">카카오톡</button><button type="button">전화</button></div><span class="sep"></span><div class="ch" data-g="time"><button type="button">오전</button><button type="button">오후</button><button type="button" class="on">저녁</button></div></div></div>
+<div class="cq"><p class="ql"><i>4</i>원하는 상담</p><div class="qrow"><div class="ch" data-g="how"><button type="button" class="on">현장 실측</button><button type="button">매장 방문</button><button type="button">전화 상담</button></div><span class="brk"></span><div class="ch" data-g="type"><button type="button">이대로 견적</button><button type="button" class="on">추천 받고 조율</button><button type="button">전문가에게</button></div></div></div>
 <div class="cq"><p class="ql"><i>5</i>연락처</p><div><div class="qrow f"><input class="in" id="csName" placeholder="이름" aria-label="이름"><input class="in" id="csPhone" placeholder="휴대폰 번호 ( - 없이)" aria-label="휴대폰 번호"></div><a href="#" class="qlink">로그인하고 자동 입력</a></div></div>
 <div class="agr">
 <label><input type="checkbox" id="csAg1"> [필수] 개인정보 제3자 제공 동의<a href="#">내용 보기</a></label>
