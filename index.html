@@ -791,6 +791,20 @@ select.in{-webkit-appearance:none;appearance:none;padding-right:44px;background:
 #dzClose{position:absolute;top:14px;right:14px;z-index:30;border:0;background:none;font-size:30px;line-height:1;padding:4px 8px;color:#222;cursor:pointer}
 body.dz-open .util>.wrap,body.dz-open .gnb>.wrap,body.dz-open .lnb>.wrap{width:auto!important;max-width:none!important;margin:0!important;padding:0 24px!important}
 #dzClose{right:24px}
+.dz-p{width:clamp(440px,34vw,620px)!important}
+.dz-p{width:clamp(500px,36vw,660px)!important}
+.dz-p .fnote{font-size:11.5px;letter-spacing:-.02em}
+.dz{top:0!important;border-top:0}
+.dz-h{display:flex!important;height:56px}
+.dz-h img{display:block!important;height:18px}
+.dz-h .t{border-left:1px solid #ddd!important;padding-left:14px!important;font-weight:600}
+.dz-h .s,.dz-h .dz-save{display:none!important}
+#dzClose{position:static;margin-left:auto;font-size:28px;padding:4px 2px}
+.ed-tabs{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));padding:0!important;gap:0!important}
+.ed-tabs button{padding:16px 0 15px;align-items:center;justify-content:center}
+.ed-tabs button.on::after{left:0;right:0;height:2px}
+.ed-tabs{padding:0 22px!important}
+.dz-p{width:clamp(540px,39vw,720px)!important}
 
 /* 지도에서 찾기 */
 .mp-b{padding-top:0!important;padding-bottom:28px!important}
@@ -2063,7 +2077,6 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <div class="ed-tip" id="edTip">신청하면 담당자가 이 설계 그대로 보고 연락드려요<button type="button" aria-label="안내 닫기" onclick="this.parentNode.remove()">×</button></div>
 <button class="btn-l cta rbtn2" type="button" id="renderBtn2"><span>렌더 이미지로 미리 보기</span></button>
 <button class="btn-d grad cta" type="button" id="toConsult" style="margin-top:8px">이 설계로 상담 신청</button>
-<p class="fnote">신청하면 렌더 이미지가 자동으로 만들어져 담당자에게 전달되고, 카카오톡으로도 보내드려요.</p>
 </div>
 <p class="ed-hint" id="edHint" hidden></p><button class="btn-d cta ed-apply" type="button" id="edApply" hidden>옵션 변경하기</button>
 <button class="ed-undo" type="button" id="edUndo" hidden>바꾼 것 되돌리기</button>
@@ -2322,7 +2335,7 @@ grid();showAll();
 'use strict';
 var T = window.THREE;
 var dz = document.getElementById('dz');
-dz.appendChild(document.getElementById('dzClose'));
+// (닫기 버튼은 상단 바에 유지)
 var started = false, renderer, scene, camera, kitchen, hl, raf;
 var stages = [],bgRoom=true;
 var mats = {};
