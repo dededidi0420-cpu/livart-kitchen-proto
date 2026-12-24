@@ -2060,7 +2060,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <p class="note">* 확장 · 리모델링으로 구조가 다르면 상담 때 말씀해 주세요.</p>
 </div>
 </div>
-<div class="mf half"><button class="btn-l" type="button" data-swap="dimH1">이전</button><button class="btn-d grad" type="button" id="h2Go">AI 설계 시작</button></div>
+<div class="mf half"><button class="btn-l" type="button" data-swap="dimH1">이전</button><button class="btn-d grad" type="button" id="h2Go">등록하기</button></div>
 </div>
 </div>
 
@@ -2204,7 +2204,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <h4>AI가 우리 집 주방을 설계하고 있어요</h4>
 <p class="ld-now" id="ldNow" aria-live="polite">우리 집 구조를 살펴보는 중</p>
 <div class="bar"><i id="ldBar"></i></div><p class="ld-pct"><b id="ldPct">0</b>%</p>
-<p class="ld-k">L300 · 리바트 추천설계</p>
+<p class="ld-k">호텔 라운지 (어반다크) · L300</p>
 <ol id="ldSteps" hidden><li><span class="c"></span></li><li><span class="c"></span></li><li><span class="c"></span></li><li><span class="c"></span></li></ol>
 </div>
 </section>
@@ -2460,7 +2460,7 @@ function showAll(){cur=-1;$('plGrid').hidden=false;$('plCard').hidden=true;$('pl
 function sync(){var d=$('selDong').value,h=$('selHo').value;if(d&&h&&MAP[d]!=null)pick(MAP[d],true);else if(cur>=0&&auto)showAll();}
 $('selDong').addEventListener('change',sync);$('selHo').addEventListener('change',sync);
 $('plAll').addEventListener('click',showAll);
-$('h2Go').addEventListener('click',function(){if(cur<0)return;document.querySelectorAll('.dim.show').forEach(function(d){d.classList.remove('show');});document.body.style.overflow='';window.openDesign();});
+$('h2Go').addEventListener('click',function(){if(cur<0)return;document.querySelectorAll('.dim.show').forEach(function(d){d.classList.remove('show');});$('dimS').classList.add('show');});
 grid();showAll();
 })();
 
