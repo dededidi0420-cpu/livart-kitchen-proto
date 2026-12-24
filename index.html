@@ -617,6 +617,110 @@ select.in{-webkit-appearance:none;appearance:none;padding-right:44px;background:
 .lay-mag .bp .im::after{background:linear-gradient(90deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.8))}
 .dz-p{width:520px}
 
+/* 오늘의집 참고 UI */
+.dz-hint3{position:absolute;left:16px;bottom:12px;margin:0;font-size:12px;color:#8A8F96;z-index:2}
+.dz-tools .bgb.on{color:#222;font-weight:700}
+.esz{display:flex;align-items:center;gap:8px;margin:20px 0 6px;padding:14px 16px;border:1px solid #E5E5E5}
+.esz b{font-size:15px}.esz .tg{font-size:12px;padding:2px 8px;background:#F1F3F5;color:#555}
+.estep{display:flex;align-items:center;gap:8px;padding:9px 0;font-size:15px}
+.estep span{flex:1;color:#333}
+.estep button{width:32px;height:32px;border:0;background:none;font-size:20px;color:#555}
+.estep b{min-width:84px;height:38px;border:1px solid #DDD;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700}
+.eguide{margin-top:14px;background:#F4F5F6;padding:0 16px}
+.eguide summary{list-style:none;cursor:pointer;height:46px;display:flex;align-items:center;font-size:14.5px;gap:8px}
+.eguide summary::before{content:"i";width:16px;height:16px;border:1.3px solid #555;border-radius:50%;font-size:11px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:#555}
+.eguide summary::after{content:"";margin-left:auto;width:8px;height:8px;border-right:1.5px solid #555;border-bottom:1.5px solid #555;transform:rotate(45deg) translateY(-3px)}
+.eguide[open] summary::after{transform:rotate(-135deg)}
+.eguide p{margin:0;padding:0 0 14px;font-size:13.5px;color:#666;line-height:1.6}
+.ediag{margin-top:12px}
+.esm{display:block;margin-top:3px;font-size:12.5px;color:#999;font-weight:400}
+.efurn{display:flex;flex-direction:column;gap:8px}
+.efurn label{display:flex;align-items:center;gap:10px;height:50px;padding:0 16px;border:1px solid #E2E2E2;font-size:15px;cursor:pointer}
+.efurn label.on{border-color:#222}
+.efurn input{position:absolute;opacity:0;pointer-events:none}
+.efurn .cb{width:20px;height:20px;border:1.5px solid #CCC;display:flex;align-items:center;justify-content:center;color:transparent;border-radius:3px}
+.efurn label.on .cb{background:#222;border-color:#222;color:#fff}
+.efurn small{color:#999;font-size:13px;font-weight:400}
+.egr{display:flex;gap:6px;margin:-4px 0 14px}
+.egr button{height:34px;padding:0 14px;border:1px solid #DDD;border-radius:17px;background:#fff;font-size:13.5px;color:#444}
+.egr button.on{background:#222;border-color:#222;color:#fff}
+.ed-tip{position:relative;display:flex;align-items:center;gap:10px;margin:0 0 10px auto;width:max-content;padding:8px 12px;background:#222;color:#fff;font-size:13px}
+.ed-tip::after{content:"";position:absolute;right:28px;bottom:-6px;border:6px solid transparent;border-top-color:#222;border-bottom:0}
+.ed-tip button{border:0;background:none;color:#fff;font-size:15px;padding:0}
+/* 패널 정리: 살짝 둥글게 · 얇은 글씨 */
+.dz-p{--r:8px}
+.dz-p .eshape button,.dz-p .emod button,.dz-p .eplan button,.dz-p .efurn label,.dz-p .esz,.dz-p .ediag,.dz-p .eguide,.dz-p .ere,.dz-p .estep b,.dz-p .ecls button,.dz-p .pcard .im,.dz-p .dsw .sq,.dz-p .eshape .ic,.dz-p .emod img,.dz-p .cta,.dz-p .ed-apply,.dz-p .ed-tip{border-radius:var(--r)}
+.dz-p .dsw.on .sq::after,.dz-p .pcard.on .im::after,.dz-p .emod button.on::after,.dz-p .eshape button.on::after,.dz-p .eplan button.on::after{border-radius:calc(var(--r) + 2px)}
+.dz-p .pcard.on .im::after{border-radius:var(--r)}
+.dz-p .eplan button.on::after,.dz-p .eshape button.on::after,.dz-p .emod button.on::after{border-radius:var(--r)}
+.ed-h h4{font-weight:500}
+.ed-tabs .tl{font-weight:500;font-size:14px}
+.ed-tabs button.on .tl{font-weight:700}
+.ed-tabs .tv{color:#888;font-size:12px}
+.ech button,.ech button.on{font-weight:400}
+.ech button small{display:none}
+.ech button.on{font-weight:500}
+.egr button{border-color:#E5E5E5}
+.pcard .nm,.dsw .nm{font-weight:400;color:#333}
+.pcard.on .nm,.dsw.on .nm{font-weight:500}
+.pcard .sb{display:none}
+.pcard .im{border-color:#EDEDED}
+.eshape b,.emod b{font-weight:500}
+.ecls button{font-weight:500}
+.esub{font-weight:500}
+.esz b,.efurn b,.eplan button b{font-weight:500}
+.estep b{font-weight:500}
+.ere{font-weight:500;border-color:#DDD}
+.dz-p .cta,.ed-apply{font-weight:500}
+.rbtn2 span{font-weight:500}
+.ed-tip{font-size:12.5px}
+/* 오늘의집 톤: 선택은 블랙, 체크 배지·말풍선 제거, 패널 넓게 */
+.dz-p{width:clamp(520px,40vw,760px)}
+.dz-p .bdg,.ed-tip{display:none!important}
+.dz-p .dsw.on .sq::after,.dz-p .pcard.on .im::after,.dz-p .emod button.on::after,.dz-p .eshape button.on::after,.dz-p .eplan button.on::after{background:#222;padding:1.5px}
+.dz-p .dsw.on .sq::after{inset:-3px}
+.dz-p .esub em,.dz-p .dsw.on .nm,.dz-p .pcard.on .nm,.dz-p .eshape button.on b,.dz-p .ed-hint{background:none;-webkit-text-fill-color:currentColor;color:#222}
+.dz-p .ed-hint{color:#666}.dz-p .ed-hint::before{background:#222}
+.dz-p .eshape button.on,.dz-p .eplan button.on{background:#fff}
+.dz-p .eshape .ic svg{stroke:#222!important}
+.dz-p .egrid.four{grid-template-columns:repeat(5,minmax(0,1fr))}
+.dz-p .egrid.five{grid-template-columns:repeat(6,minmax(0,1fr))}
+/* 정리 2차 */
+.ed-tabs .tv,.ed-tabs .tck{display:none!important}
+.ed-tabs button{padding:16px 2px 14px}
+.ed-tabs .tl{font-size:15px}
+.dz-p .egrid.five,.dz-p .egrid.four{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 8px}
+.dz-p .dsw.on .sq::after,.dz-p .pcard.on .im::after,.dz-p .emod button.on::after,.dz-p .eshape button.on::after,.dz-p .eplan button.on::after{display:none}
+.dz-p .pcard,.dz-p .dsw{padding:6px 6px 8px;border:1px solid transparent;border-radius:8px}
+.dz-p .pcard.on,.dz-p .dsw.on{border-color:#222}
+.dz-p .pcard .im{border:1px solid #EFEFEF}
+.dz-p .dsw .sq{box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.dz-p .emod button.on,.dz-p .eshape button.on,.dz-p .eplan button.on{border:1px solid #222;padding-left:inherit}
+.dz-p .eshape button{border:1px solid #E2E2E2;padding:12px 4px 10px}
+.dz-p .eshape button.on{padding:12px 4px 10px;background:#fff}
+.dz-p .eshape .ic{background:none}
+.dz-p .emod button.on{padding:6px}
+.dz-p .eplan button{border:1px solid #E2E2E2;padding:0 16px;gap:10px}
+.dz-p .eplan button.on{padding:0 16px;background:#fff}
+.cbx{width:20px;height:20px;border:1.5px solid #CCC;border-radius:3px;display:flex;align-items:center;justify-content:center;flex:none;color:#fff}
+.eplan button.on .cbx{background:#222;border-color:#222}
+.cbx .ck{width:12px;height:12px}
+/* 컬러 칩: 오늘의집 방식 + 추천설계 컬러 선택 */
+.dz-p .egrid.five{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 12px}
+.dz-p .dsw,.dz-p .dsw.on{padding:0;border:0}
+.dz-p .dsw .sq{border-radius:10px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.09)}
+.dz-p .dsw .sq em{font-size:11px;opacity:.85}
+.dz-p .dsw .nm{margin-top:8px;font-size:13.5px}
+.dz-p .dsw.on .sq::after{display:block;inset:-3px;padding:2.5px;border-radius:13px;background:var(--grad)}
+.dz-p .dsw.on .nm{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;font-weight:500}
+.dz-p .dsw.on .sq::after{inset:0;padding:2.5px;border-radius:10px}
+.dz-p .ed-apply{background:var(--grad)!important;color:#fff}.dz-p .ed-apply:disabled{opacity:.75}
+/* 구성품 카드: 컬러칩과 같은 크기·간격, 4개 */
+.dz-p .egrid.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 12px}
+.dz-p .pcard{padding:6px 6px 8px}
+.dz-p .pcard .im{border-radius:10px}
+.dz-p .pcard .nm{font-size:13.5px;margin-top:8px}
+
 /* 지도에서 찾기 */
 .mp-b{padding-top:0!important;padding-bottom:28px!important}
 .mp-top{display:flex;align-items:center;gap:14px;margin-top:4px}
@@ -746,6 +850,63 @@ select.in{-webkit-appearance:none;appearance:none;padding-right:44px;background:
 .lg-in.emb .lg-back{position:absolute;left:0;top:0;right:auto;padding:4px}
 .cs-m.lg-host .lg-in.emb{padding:28px 32px 28px}
 .cs-m.lg-host .lg-in.emb .lg-back{left:22px;top:22px}
+/* 스타일 카드 선택 블랙 */
+#dimS .pc.on .ph::after{background:#222;padding:1.5px}
+#dimS .pc.on .rd,.pc.on .rd{background:#222!important}
+/* 전체 글씨 얇게 (오늘의집 톤) */
+#dimS .h1t,#dimS .mh h3,#dimS h4,.dz h4{font-weight:600}
+#dimS b,#dimS strong,.dz b,.dz strong,.cs b,.br b,.sdw h4{font-weight:500}
+#dimS button,.dz button,.cs button{font-weight:400}
+#dimS .btn-d,#dimS .btn-l,.dz .btn-d,.dz .btn-l,.cs .btn-d,.cs .btn-l,.dz .cta,.sfoot .pv,#goDesign,.br-cta,.br-btn,.rv-pill,.rv-cta{font-weight:500}
+.pc .tt{font-weight:500}#dimS .grp h5{font-weight:600}
+.ed-tabs button.on .tl{font-weight:600}.ed-tabs .tl{font-weight:400}
+.pills button,.pills button.on{font-weight:400}
+
+.bp h3{font-weight:600}
+/* 스타일·브로셔 등 앞뒤 단계도 얇게 */
+#dimS .h1t,#dimS .mh h3,#dimS h4,.dz h4,#dimS .grp h5,.ed-tabs button.on .tl{font-weight:500}
+#dimS .grp h5{font-size:18px}
+.bp h3{font-weight:500}
+.br-h b,.bp .est b,.br-cta,.br-btn,.bm-h b,.bm-q,.bmc b,.bm-b1,.bm-b2,.bm-src span,.bm-ch button,.rv-pill,.rv-cta,.sdw h4,.sdw-tab button.on,.sdw-f .btn-d{font-weight:500}
+.bm-q{font-size:16px}
+.pc .tg,.pc .rd{font-weight:400}
+#dimS .mh h3{font-weight:400}
+.cs-h b{font-weight:400}
+/* 스타일 고르기: 오늘의집 톤 */
+#dimS .pc .ph{border-radius:10px;overflow:hidden}
+#dimS .pc.on .ph::after{border-radius:10px;padding:1.5px;background:#222}
+#dimS .pc .tg{border-radius:0 0 8px 0;font-weight:500}
+#dimS .pc .dt{font-weight:400}
+#dimS .pc .tt{margin-top:10px}
+#dimS .pc .ds,#dimS .pc .hs{display:block;margin:0;background:#F5F6F7;padding:0 12px}
+#dimS .pc .ds{margin-top:8px;padding-top:10px;border-radius:8px 8px 0 0;font-size:13.5px;color:#555}
+#dimS .pc .hs{padding-bottom:10px;border-radius:0 0 8px 8px;font-size:12.5px;color:#999}
+#dimS .pills button{border-color:#E5E5E5}
+#dimS .pills button.on{border:1.5px solid #222}
+.sfoot .pv,#goDesign{border-radius:8px}
+#dimS .sdw-tab button.on{border-width:1.5px}
+#dimB .login b{font-weight:400}#dimB .login a{text-decoration:none}
+/* 칩 선택 테두리 얇게 */
+#dimS .pills button.on{border:1px solid #222!important;padding:0 18px 0 7px!important}
+/* 스타일 고르기: 오늘의집 자재등급 카드처럼 정리 */
+#dimS .grp h5 small{display:none}
+#dimS .grp h5{font-size:17px}
+#dimS .grp h5 i{width:22px;height:22px}
+#dimS .pk{gap:14px}
+#dimS .pc{border:1px solid #E5E5E5;border-radius:12px;padding:12px 12px 14px;background:#fff}
+#dimS .pc.on{border-color:#222}
+#dimS .pc .ph{border-radius:8px}
+#dimS .pc.on .ph::after{display:none}
+#dimS .pc .rd{display:none}
+#dimS .pc .tt{position:relative;margin-top:12px;padding-left:28px;font-size:16px}
+#dimS .pc .tt::before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:1.5px solid #D5D5D5;box-sizing:border-box;background:#fff}
+#dimS .pc.on .tt::before{border:6px solid #222}
+#dimS .pc .ds{background:none;padding:0 0 0 28px;margin-top:4px;font-size:13.5px;color:#888;border-radius:0}
+#dimS .pc .hs{display:none}
+#dimS .pc .tg{top:8px;left:8px;border-radius:4px;padding:3px 8px;font-size:11.5px}
+#dimS .pc .dt{height:28px;padding:0 12px;font-size:12.5px}
+#dimS .pc.soon{background:#FAFAFA}
+#dimS .pc.soon .tt::before{background:#F2F2F2}
 /* required styles */
 
 .leaflet-pane,
@@ -1667,7 +1828,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <button type="button" data-view="full" class="on"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 2l7 4v8l-7 4-7-4V6z"/><path d="M3 6l7 4 7-4M10 10v8"/></svg>전체보기</button>
 <button type="button" data-view="top"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="13" height="13"/></svg>탑뷰</button>
 <button type="button" data-view="front"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="6" width="14" height="10"/><path d="M3 10h14"/></svg>정면</button>
+<button type="button" id="bgBtn" class="bgb"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 9l7-5.5L17 9v8H3z"/><path d="M8 17v-4.5h4V17"/></svg><span>배경</span></button>
 </div>
+<p class="dz-hint3">드래그로 회전 · 스크롤로 확대/축소</p>
 <button class="dz-rbtn" type="button" id="renderBtn" hidden><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.6"/></svg></span>렌더 이미지</button>
 
 <div class="rdr" id="rdr" hidden>
@@ -1701,6 +1864,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <div class="pp-b ed-b" id="edBody"></div>
 <div class="pp-f">
 <div id="edMain">
+<div class="ed-tip" id="edTip">신청하면 담당자가 이 설계 그대로 보고 연락드려요<button type="button" aria-label="안내 닫기" onclick="this.parentNode.remove()">×</button></div>
 <button class="btn-l cta rbtn2" type="button" id="renderBtn2"><span>렌더 이미지로 미리 보기</span><small>선택 · 약 10초</small></button>
 <button class="btn-d grad cta" type="button" id="toConsult" style="margin-top:8px">이 설계로 상담 신청</button>
 <p class="fnote">신청하면 렌더 이미지가 자동으로 만들어져 담당자에게 전달되고, 카카오톡으로도 보내드려요.</p>
@@ -1942,7 +2106,7 @@ document.querySelectorAll('.lg-sns button').forEach(function(b){b.addEventListen
 var T = window.THREE;
 var dz = document.getElementById('dz');
 var started = false, renderer, scene, camera, kitchen, hl, raf;
-var stages = [];
+var stages = [],bgRoom=false;
 var mats = {};
 var tex = {};
 
@@ -1974,7 +2138,9 @@ var COMP={
   hood:{n:'후드',none:1,list:[['리바트 슬림글라스 후드','리바트','h_slim',0],['리바트 스퀘어 레인지 후드','리바트','h_square',1],['낮은 빌트인 후드','리바트','h_builtin',0],['낮은 슬라이딩 후드','리바트','h_slide',0],['리바트 600 슬림 후드','리바트','h_600',0],['리바트 침니후드','리바트','h_chim',1],['리바트 프리미엄 매립 후드','리바트','h_prem',0]]},
   fridge:{n:'냉장고',none:1,brands:[['삼성 비스포크',102],['LG 오브제',39]],list:[['BESPOKE 4도어','삼성 비스포크','f_bespoke',91.2],['김치플러스 3도어 (우)','삼성 비스포크','f_kimR',69.5],['김치플러스 3도어 (좌)','삼성 비스포크','f_kimL',69.5],['1도어 냉동고 락스메탈','삼성 비스포크','f_frz1',55.2],['1도어 냉동고 세라블랙','삼성 비스포크','f_frz2',55.2],['1도어 냉동고 세라화이트','삼성 비스포크','f_frz3',55.2],['1도어 냉동고 타임리스','삼성 비스포크','f_frz4',55.2],['컨버터블 냉장고 1도어','LG 오브제','f_frz3',59.5],['컨버터블 냉동고 1도어','LG 오브제','f_frz1',59.5],['컨버터블 김치냉장고','LG 오브제','f_frz4',59.5]]}
 };
-var st={model:'L300',cls:'L-CLASS',mat:'우드(동조)',door:5,matU:'우드(동조)',doorU:5,part:'all',shape:0,island:false,topK:'Ceramic',top:0,sink:0,faucet:0,cook:0,hood:0,fridge:-1,plan:0};
+var st={model:'L300',cls:'L-CLASS',mat:'우드(동조)',door:5,matU:'우드(동조)',doorU:5,part:'all',shape:0,island:false,topK:'Ceramic',top:0,sink:0,faucet:0,cook:0,hood:0,fridge:-1,plan:0,lens:[3.0,1.8,1.8],isl:1.6,furn:{upper:1,tall:0,bar:0,fcab:0,rice:0,micro:0}};
+function lensOf(s){var L=s.lens;return [[L[0]],[L[0],L[1]],[L[0],L[1],L[2]],[L[0],L[0]]][s.shape];}
+var FURN=[['upper','상부장',''],['tall','키큰장','기준 600mm'],['bar','홈바장','기준 600mm'],['fcab','냉장고장','기준 1000mm'],['rice','밥솥장',''],['micro','전자레인지장','']];
 function cp(o){return JSON.parse(JSON.stringify(o));}
 var dr=cp(st);
 function doorOf(s,u){return MATS[u?s.matU:s.mat][u?s.doorU:s.door];}
@@ -2008,7 +2174,7 @@ function build(){
   renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;
   renderer.outputEncoding=T.sRGBEncoding;
   el.appendChild(renderer.domElement);
-  scene=new T.Scene();scene.background=new T.Color('#ECECEA');
+  scene=new T.Scene();scene.background=new T.Color('#E9ECEF');
   camera=new T.PerspectiveCamera(38,1,0.1,100);
   scene.add(new T.HemisphereLight(0xffffff,0x9a8f84,0.6));
   var sun=new T.DirectionalLight(0xffffff,0.75);sun.position.set(4,6,6);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);
@@ -2032,6 +2198,7 @@ function build(){
   var floor=new T.Mesh(new T.PlaneGeometry(7,6),mats.floor);floor.rotation.x=-Math.PI/2;floor.position.set(1.7,0,2.2);floor.receiveShadow=true;room.add(floor);
   room.add(box(5.2,2.4,0.12,mats.wall,1.0,1.2,-0.06));
   room.add(box(0.12,2.4,3.2,mats.wall,3.66,1.2,1.5));
+  var sc=new T.Mesh(new T.PlaneGeometry(12,10),new T.ShadowMaterial({opacity:0.16}));sc.rotation.x=-Math.PI/2;sc.position.set(1.7,0.001,1.5);sc.receiveShadow=true;scene.add(sc);window.__shadowPlane=sc;
   scene.add(room);
 
   kitchen=new T.Group();
@@ -2064,7 +2231,7 @@ function build(){
 
   stages=[[room],[base],[top],[upper]];
   [base,top,upper].forEach(function(g){g.visible=false;});
-  room.visible=false;
+  room.visible=false;window.__room=room;
   applyAll();
   resize();window.addEventListener('resize',resize);
   setView('full',true);
@@ -2072,11 +2239,11 @@ function build(){
   loop();
 }
 function resize(){if(!renderer)return;var el=document.getElementById('d3');var w=el.clientWidth,h=el.clientHeight;renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();}
-var target=new (window.THREE?THREE.Vector3:Object)(1.72,1.2,0.4);
-var orb={th:0.0,ph:1.3,r:5.7};
+var target=new (window.THREE?THREE.Vector3:Object)(1.75,1.12,0.75);
+var orb={th:-0.55,ph:1.12,r:6.9};
 function placeCam(){camera.position.set(target.x+orb.r*Math.sin(orb.ph)*Math.sin(orb.th),target.y+orb.r*Math.cos(orb.ph),target.z+orb.r*Math.sin(orb.ph)*Math.cos(orb.th));camera.lookAt(target);}
-var VIEWS={full:{th:0.0,ph:1.3,r:5.7},top:{th:0.0,ph:0.08,r:6.2},front:{th:0.0,ph:1.5,r:5.2}};
-function setView(v,now){var o=VIEWS[v];orb.th=o.th;orb.ph=o.ph;orb.r=o.r;placeCam();document.querySelectorAll('#dzTools button').forEach(function(b){b.classList.toggle('on',b.dataset.view===v);});}
+var VIEWS={full:{th:-0.55,ph:1.12,r:6.9},top:{th:0.0,ph:0.08,r:6.2},front:{th:0.0,ph:1.5,r:5.2}};
+function setView(v,now){var o=VIEWS[v];orb.th=o.th;orb.ph=o.ph;orb.r=o.r;placeCam();document.querySelectorAll('#dzTools button[data-view]').forEach(function(b){b.classList.toggle('on',b.dataset.view===v);});}
 function bindOrbit(c){
   var down=null,moved=0;
   c.addEventListener('pointerdown',function(e){down={x:e.clientX,y:e.clientY,th:orb.th,ph:orb.ph};moved=0;c.setPointerCapture(e.pointerId);});
@@ -2111,10 +2278,16 @@ function runZ(x0,z0,len){var g=new T.Group();g.add(box(len,0.1,0.52,mats.dark,x0
 function rebuildExtra(S){
   var u=kitchen.userData;if(u.extra){kitchen.remove(u.extra);}
   var g=new T.Group();
-  if(S.shape===1)g.add(legX(2.5,0.6,1.5,-1));
-  if(S.shape===2){g.add(legX(2.5,0.6,1.5,-1));g.add(legX(0.1,0.6,1.5,1));}
+  var lb=(S.lens[1]||1.8)-0.3,lc=(S.lens[2]||1.8)-0.3;
+  if(S.shape===1)g.add(legX(2.5,0.6,lb,-1));
+  if(S.shape===2){g.add(legX(2.5,0.6,lb,-1));g.add(legX(0.1,0.6,lc,1));}
   if(S.shape===3)g.add(runZ(0.1,2.2,3.0));
-  if(S.island){var iz=S.shape===3?1.3:1.75;var ig=runZ(0.8,iz,1.6);g.add(ig);}
+  if(S.island){var iz=S.shape===3?1.3:1.75;var il=S.isl||1.6;var ig=runZ(1.6-il/2,iz,il);g.add(ig);}
+  var F=S.furn||{};var tx=3.12;
+  if(F.tall){g.add(box(0.6,2.3,0.6,mats.doorU,tx+0.3,1.15,0.3,'door'));g.add(box(0.004,2.26,0.01,mats.dark,tx+0.3,1.15,0.605));tx+=0.6;}
+  if(F.bar){g.add(box(0.6,2.3,0.6,mats.doorU,tx+0.3,1.15,0.3,'door'));var sh=new T.MeshStandardMaterial({color:new T.Color('#E8D2AE').convertSRGBToLinear(),roughness:0.6});g.add(box(0.52,0.62,0.02,sh,tx+0.3,1.2,0.61));g.add(box(0.52,0.02,0.5,sh,tx+0.3,1.2,0.35));tx+=0.6;}
+  if(F.fcab){g.add(box(1.0,0.45,0.6,mats.doorU,tx+0.5,2.07,0.3,'door'));tx+=1.0;}
+  kitchen.userData.upper.children.forEach(function(c){if(c.material!==mats.tile)c.visible=F.upper!==0;});
   /* 냉장고 */
   if(S.fridge>-1){var fw=COMP.fridge.list[S.fridge][3]/100;var fc=/블랙|락스/.test(COMP.fridge.list[S.fridge][0])?'#3A3B3D':/타임리스/.test(COMP.fridge.list[S.fridge][0])?'#CFC8BC':'#E9E8E4';
     var fm=new T.MeshStandardMaterial({color:new T.Color(fc).convertSRGBToLinear(),roughness:0.35,metalness:0.1});
@@ -2147,7 +2320,8 @@ function imgOf(k){return (window.PIMG&&window.PIMG[k])||(window.LIMG&&window.LIM
 var grainURL=null,topURL={};
 function lum(h){var c=parseInt(h.slice(1),16);return (0.3*(c>>16)+0.59*((c>>8)&255)+0.11*(c&255));}
 function showPanel(k){['ppLoad','ppEd'].forEach(function(id){document.getElementById(id).classList.remove('show');});document.getElementById(k==='load'?'ppLoad':'ppEd').classList.add('show');}
-var tab='comp',sub='sink',fbrand=0;
+var tab='comp',sub='sink',fbrand=0,grade='전체';
+function gradeOf(it,i){var n=it[0];if(/프랑케|레지녹스|LG|아르띠|프리미엄|침니|타스카/.test(n))return '프리미엄';if(/860|HYT|쿠첸|슬림글라스|850|840|웨버트/.test(n))return '베스트';return '가성비';}
 var TABS=[['model','모델 · 도어'],['shape','형태'],['top','상판 컬러'],['comp','구성품'],['plan','배치안']];
 function tabVal(k){
   if(k==='model')return dr.model+' · '+doorOf(dr)[1];
@@ -2165,18 +2339,18 @@ function card(name,subtxt,img,on,i,none){
 }
 function chips(list,cur,attr){return '<div class="ech">'+list.map(function(c){var v=c[0];return '<button type="button" '+attr+'="'+v+'"'+(v===cur?' class="on"':'')+(c[2]?' disabled':'')+'>'+v+(c[1]!=null&&c[1]!==''?'<small>'+c[1]+'</small>':'')+'</button>';}).join('')+'</div>';}
 function shapeSvg(k,isl){
-  var L=SHAPES[k][2],s=60,ox=30,oy=26,segs=[];
+  var L=lensOf(dr),s=60*Math.min(1,3.0/Math.max(3.0,L[0])),ox=30,oy=26,segs=[];
   segs.push([ox,oy,L[0]*s,18,1]);
   if(k===1)segs.push([ox+L[0]*s-18,oy+18,18,L[1]*s-18,2]);
   if(k===2){segs.push([ox,oy+18,18,L[1]*s-18,2]);segs.push([ox+L[0]*s-18,oy+18,18,L[2]*s-18,3]);}
   if(k===3)segs.push([ox,oy+2.3*s,L[1]*s,18,2]);
   var g='<svg viewBox="0 0 270 '+(k===3||k===2||k===1?200:110)+'" width="100%" aria-label="'+SHAPES[k][0]+' 배치도">';
-  g+='<rect x="'+(ox-10)+'" y="'+(oy-10)+'" width="'+(L[0]*s+20)+'" height="5" fill="#9A9A9A"/><text x="'+(ox+L[0]*s/2)+'" y="'+(oy-16)+'" font-size="10" fill="#888" text-anchor="middle">벽</text>';
-  segs.forEach(function(r){g+='<rect x="'+r[0]+'" y="'+r[1]+'" width="'+r[2]+'" height="'+r[3]+'" fill="#D9D9D9" stroke="#222" stroke-width="1"/><circle cx="'+(r[0]+r[2]/2)+'" cy="'+(r[1]+r[3]/2)+'" r="7" fill="#222"/><text x="'+(r[0]+r[2]/2)+'" y="'+(r[1]+r[3]/2+3.5)+'" font-size="9" fill="#fff" text-anchor="middle" font-weight="700">'+r[4]+'</text>';
-    var len=SHAPES[k][2][r[4]-1].toFixed(1)+' m';
-    if(r[2]>r[3])g+='<text x="'+(r[0]+r[2]/2)+'" y="'+(r[1]+r[3]+13)+'" font-size="10" fill="#444" text-anchor="middle">'+len+'</text>';
-    else g+='<text x="'+(r[0]+r[2]+6)+'" y="'+(r[1]+r[3]/2+3)+'" font-size="10" fill="#444">'+len+'</text>';});
-  if(isl){var iy=k===3?oy+1.15*s:oy+1.4*s;g+='<rect x="'+(ox+0.7*s)+'" y="'+iy+'" width="'+(1.6*s)+'" height="22" fill="#EFEFEF" stroke="#222" stroke-dasharray="3 2"/><text x="'+(ox+1.5*s)+'" y="'+(iy+14)+'" font-size="9.5" fill="#555" text-anchor="middle">아일랜드 1.6 m</text>';}
+  g+='<line x1="'+(ox-10)+'" y1="'+(oy-7)+'" x2="'+(ox+L[0]*s+10)+'" y2="'+(oy-7)+'" stroke="#C8C8C8" stroke-width="1.5"/><text x="'+(ox+L[0]*s/2)+'" y="'+(oy-13)+'" font-size="8.5" fill="#AAA" text-anchor="middle">벽</text>';
+  segs.forEach(function(r){g+='<rect x="'+r[0]+'" y="'+r[1]+'" width="'+r[2]+'" height="'+r[3]+'" fill="#F4F4F4" stroke="#9A9A9A" stroke-width="0.8"/><text x="'+(r[0]+r[2]/2)+'" y="'+(r[1]+r[3]/2+3)+'" font-size="8.5" fill="#888" text-anchor="middle">'+r[4]+'</text>';
+    var len=L[r[4]-1].toFixed(1)+' m';
+    if(r[2]>r[3])g+='<text x="'+(r[0]+r[2]/2)+'" y="'+(r[1]+r[3]+12)+'" font-size="8.5" fill="#777" text-anchor="middle">'+len+'</text>';
+    else g+='<text x="'+(r[0]+r[2]+6)+'" y="'+(r[1]+r[3]/2+3)+'" font-size="8.5" fill="#777">'+len+'</text>';});
+  if(isl){var iy=k===3?oy+1.15*s:oy+1.4*s;g+='<rect x="'+(ox+0.7*s)+'" y="'+iy+'" width="'+(1.6*s)+'" height="22" fill="#FAFAFA" stroke="#9A9A9A" stroke-width="0.8" stroke-dasharray="3 2"/><text x="'+(ox+1.5*s)+'" y="'+(iy+14)+'" font-size="8.5" fill="#888" text-anchor="middle">아일랜드 1.6 m</text>';}
   return g+'</svg>';
 }
 var SHAPE_ICON=['<path d="M6 18h28" stroke-width="5"/>','<path d="M6 12h26v18" stroke-width="5" fill="none"/>','<path d="M8 30V12h24v18" stroke-width="5" fill="none"/>','<path d="M6 12h28M6 28h28" stroke-width="5"/>'];
@@ -2191,31 +2365,35 @@ function renderEd(){
     h+='<div class="ecls">'+Object.keys(MODELS).map(function(c){return '<button type="button" data-cls="'+c+'"'+(c===dr.cls?' class="on"':'')+'>'+c+'</button>';}).join('')+'</div>';
     h+='<div class="emod">'+MODELS[dr.cls].map(function(m){return '<button type="button" data-m="'+m[0]+'"'+(m[0]===dr.model?' class="on"':'')+'><img src="'+m[1]+'" alt=""><span><b>'+m[0]+'</b><small>컬러 '+m[2]+'종</small></span></button>';}).join('')+'</div>';
     var up=dr.part==='upper',mk=up?dr.matU:dr.mat,di=up?dr.doorU:dr.door,code=modelOf(dr)[3];
-    h+='<p class="esub">'+(dr.part==='all'?'하부장 · 상부장 같은 색':dr.part==='base'?'하부장 도어 색':'상부장 도어 색')+'<em>'+MATS[mk][di][1]+'</em></p>';
     h+=chips(Object.keys(MATS).map(function(k){return [k,MATS[k].length];}),mk,'data-mat');
     h+='<div class="egrid five">'+MATS[mk].map(function(d,i){return sw(code+d[0],d[1],d[2],i===di&&mk===(up?dr.matU:dr.mat),i,mk);}).join('')+'</div>';
   }
   if(tab==='shape'){
     h+='<div class="eshape">'+SHAPES.map(function(s,i){return '<button type="button" data-s="'+i+'"'+(i===dr.shape?' class="on"':'')+'><span class="ic"><svg width="40" height="40" viewBox="0 0 40 40" stroke="'+(i===dr.shape?'#5E92D4':'#222')+'">'+SHAPE_ICON[i]+'</svg>'+(i===dr.shape?BADGE:'')+'</span><b>'+s[0]+'</b></button>';}).join('')+'</div>';
     h+='<label class="eisl"><input type="checkbox" id="edIsl"'+(dr.island?' checked':'')+'> 아일랜드 추가</label>';
-    h+='<div class="ediag">'+shapeSvg(dr.shape,dr.island)+'</div><p class="enote">길이는 우리 집 평면에 맞춰 자동으로 정해져요. 정확한 치수는 실측 때 맞춰요.</p>';
+    var nm=[['일자 하부장'],['일자 하부장','ㄱ자 하부장'],['일자 하부장','왼쪽 하부장','오른쪽 하부장'],['벽쪽 하부장','마주보는 하부장']][dr.shape];
+    h+='<div class="esz"><b>우리 집 주방 크기</b><span class="tg">평면에서 가져왔어요</span></div>';
+    nm.forEach(function(n,i){var idx=dr.shape===3?0:i;h+='<div class="estep"><span>'+n+'</span><button type="button" data-st="'+idx+'" data-d="-0.1" aria-label="'+n+' 줄이기">−</button><b>'+lensOf(dr)[i].toFixed(1)+' m</b><button type="button" data-st="'+idx+'" data-d="0.1" aria-label="'+n+' 늘리기">+</button></div>';});
+    if(dr.island)h+='<div class="estep"><span>아일랜드</span><button type="button" data-st="isl" data-d="-0.1" aria-label="아일랜드 줄이기">−</button><b>'+dr.isl.toFixed(1)+' m</b><button type="button" data-st="isl" data-d="0.1" aria-label="아일랜드 늘리기">+</button></div>';
+    h+='<div class="ediag">'+shapeSvg(dr.shape,dr.island)+'</div>';
+    h+='<details class="eguide"><summary>길이 재는 방법</summary><p>벽에서 벽까지 하부장이 들어갈 자리를 재요. 냉장고 자리는 빼고, 창문이나 기둥이 있으면 그 앞까지 재면 돼요. 정확한 치수는 방문 실측 때 다시 맞춰요.</p></details>';
   }
   if(tab==='top'){
     h+=chips(Object.keys(TOPS).map(function(k){return [k,TOPCOUNT[k]];}),dr.topK,'data-tk');
-    h+='<p class="esub">상판 색<em>'+TOPS[dr.topK][dr.top][0]+'</em></p>';
     h+='<div class="egrid five">'+TOPS[dr.topK].map(function(t,i){var on=i===dr.top;return '<button type="button" class="dsw top'+(on?' on':'')+'" data-i="'+i+'"><span class="sq" style="background-image:url('+topSw(dr.topK,i)+')">'+(on?BADGE:'')+'</span><span class="nm">'+t[0]+'</span></button>';}).join('')+'</div>';
   }
   if(tab==='comp'){
     h+='<div class="ech sub">'+['sink','faucet','cook','hood','fridge'].map(function(k){var c=COMP[k],v=dr[k];return '<button type="button" data-sub="'+k+'"'+(k===sub?' class="on"':'')+'>'+c.n+'<small>'+(v<0?'없음':c.list[v][1])+'</small></button>';}).join('')+'</div>';
     var C=COMP[sub],items=C.list.map(function(x,i){return [x,i];});
+    if(false){h+='<div class="egr">'+['전체','가성비','베스트','프리미엄'].map(function(g){return '<button type="button" data-gr="'+g+'"'+(g===grade?' class="on"':'')+'>'+g+'</button>';}).join('')+'</div>';if(grade!=='전체')items=items.filter(function(x){return gradeOf(x[0],x[1])===grade;});}
     if(sub==='fridge'){h+='<div class="ech br">'+C.brands.map(function(b,i){return '<button type="button" data-br="'+i+'"'+(i===fbrand?' class="on"':'')+'>'+b[0]+'<small>'+b[1]+'</small></button>';}).join('')+'</div>';items=items.filter(function(x){return x[0][1]===C.brands[fbrand][0];});}
     h+='<div class="egrid four">'+(C.none?card('선택 안 함','',null,dr[sub]<0,-1,true):'')+items.map(function(x){var it=x[0];var sb=sub==='fridge'?'폭 '+it[3]+'cm':it[1];return card(it[0],sb,imgOf(it[2]),dr[sub]===x[1],x[1]);}).join('')+'</div>';
   }
   if(tab==='plan'){
-    var s=SHAPES[dr.shape],len=s[2].reduce(function(a,b){return a+b;},0).toFixed(1);
+    var s=SHAPES[dr.shape],len=lensOf(dr).reduce(function(a,b){return a+b;},0).toFixed(1);
     var P=[['기본형',12],['멀티수납형',13],['와이드수납형',14]];var show=planAlt?[P[1],P[2]]:[P[0],P[1]];
     h+='<button type="button" class="ere" id="edRe"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 11-1.6-3.9M13.5 2.5v3h-3"/></svg>다시 추천 받기</button>';
-    h+='<p class="esub">번갈아 눌러 비교하고 아래에서 확정해요</p><div class="eplan">'+show.map(function(p){var i=P.indexOf(p);return '<button type="button" data-p="'+i+'"'+(i===dr.plan?' class="on"':'')+'>'+(i===dr.plan?CK:'')+'<b>'+p[0]+'</b><span>'+s[1]+' '+len+'m · '+p[1]+'칸</span></button>';}).join('')+'</div>';
+    h+='<div class="eplan">'+show.map(function(p){var i=P.indexOf(p);return '<button type="button" data-p="'+i+'"'+(i===dr.plan?' class="on"':'')+'><span class="cbx">'+(i===dr.plan?CK:'')+'</span><b>'+p[0]+'</b><span>'+s[1]+' '+len+'m · '+p[1]+'칸</span></button>';}).join('')+'</div>';
   }
   var body=document.getElementById('edBody');body.innerHTML=h;
   bindEd(body);footer();
@@ -2234,7 +2412,10 @@ function bindEd(b){
   var isl=b.querySelector('#edIsl');if(isl)isl.addEventListener('change',function(){set(function(){dr.island=isl.checked;});});
   on('[data-tk]',function(e){set(function(){dr.topK=e.dataset.tk;dr.top=0;});});
   if(tab==='top')on('.dsw',function(e){set(function(){dr.top=+e.dataset.i;});});
-  on('[data-sub]',function(e){sub=e.dataset.sub;renderEd();});
+  on('[data-sub]',function(e){sub=e.dataset.sub;grade='전체';renderEd();});
+  on('[data-gr]',function(e){grade=e.dataset.gr;renderEd();});
+  on('[data-st]',function(e){set(function(){var d=+e.dataset.d;if(e.dataset.st==='isl'){dr.isl=Math.round(Math.min(3,Math.max(1,dr.isl+d))*10)/10;}else{var i=+e.dataset.st;dr.lens[i]=Math.round(Math.min(i?3:4.5,Math.max(i?1.2:2.4,dr.lens[i]+d))*10)/10;}});});
+  b.querySelectorAll('[data-fu]').forEach(function(c){c.addEventListener('change',function(){set(function(){dr.furn[c.dataset.fu]=c.checked?1:0;});});});
   on('[data-br]',function(e){fbrand=+e.dataset.br;renderEd();});
   on('.pcard',function(e){set(function(){dr[sub]=+e.dataset.i;});});
   on('[data-p]',function(e){set(function(){dr.plan=+e.dataset.p;});});
@@ -2261,7 +2442,7 @@ function runLoading(){
     if(i>0){steps[i-1].classList.remove('now');steps[i-1].classList.add('ok');steps[i-1].querySelector('.c').innerHTML=CK;}
     if(i>=plan.length){setTimeout(finish,500);return;}
     steps[i].classList.add('now');bar.style.width=plan[i][1]+'%';
-    stages[i].forEach(function(g){g.visible=true;});
+    stages[i].forEach(function(g){g.visible=(g===window.__room)?bgRoom:true;});
     i++;setTimeout(next,1100);
   }
   next();
@@ -2281,7 +2462,7 @@ window.openDesign=function(){
 };
 document.getElementById('dzClose').addEventListener('click',function(){dz.classList.remove('show');document.body.style.overflow='';});
 document.getElementById('tipX').addEventListener('click',function(){document.getElementById('dzTip').classList.remove('show');});
-document.querySelectorAll('#dzTools button').forEach(function(b){b.addEventListener('click',function(){setView(b.dataset.view);});});
+document.querySelectorAll('#dzTools button[data-view]').forEach(function(b){b.addEventListener('click',function(){setView(b.dataset.view);});});
 
 
 /* ---------- 렌더 ---------- */
@@ -2331,7 +2512,7 @@ function buildBroch(){
   var sw=[['도어',doorOf(st)[1],'background-color:'+doorOf(st)[2]],['상판',TOPS[st.topK][st.top][0],'background-image:url('+topSw(st.topK,st.top)+')'],['싱크볼',COMP.sink.list[st.sink][0],pimg(COMP.sink.list[st.sink][2])],['수전',COMP.faucet.list[st.faucet][0],pimg(COMP.faucet.list[st.faucet][2])],['쿡탑',st.cook>-1?COMP.cook.list[st.cook][0]:'선택 안 함',st.cook>-1?pimg(COMP.cook.list[st.cook][2]):'background:#fff'],['후드',st.hood>-1?COMP.hood.list[st.hood][0]:'선택 안 함',st.hood>-1?pimg(COMP.hood.list[st.hood][2]):'background:#fff']];
   BP.push(['구성',window.LIMG.render,'<div class="bp"><div class="im" style="background-image:url('+window.LIMG.render+');background-position:30% 50%"></div><div class="tx"><h3>이렇게<br>구성했어요</h3><p class="meta">'+st.model+' · 호텔 라운지 (어반다크) · '+SHAPES[st.shape][0]+'</p><div class="sw4">'+sw.map(function(x){return '<div><i style="'+x[2]+'"></i>'+x[0]+'<b>'+x[1]+'</b></div>';}).join('')+'</div></div></div>']);
   var pl=document.getElementById('plImg')?document.getElementById('plImg').src:'';
-  BP.push(['우리 집',pl,'<div class="bp"><div class="plan"><img src="'+pl+'" alt="우리 집 평면도"></div><div class="tx"><h3>우리 집<br>정보</h3><p class="meta">'+H.name+' '+H.dong+' '+H.ho+'<br>'+(H.plan||'')+'</p><ul><li><span>주방 위치</span><b>거실 옆 · 一자 벽면</b></li><li><span>주방 길이</span><b>'+SHAPES[st.shape][2].join(' + ')+' m</b></li><li><span>다음 단계</span><b>담당자 확인 → 방문 실측</b></li></ul><p class="est">정확한 치수와 금액은<b>실측 후 안내드려요</b></p></div></div>']);
+  BP.push(['우리 집',pl,'<div class="bp"><div class="plan"><img src="'+pl+'" alt="우리 집 평면도"></div><div class="tx"><h3>우리 집<br>정보</h3><p class="meta">'+H.name+' '+H.dong+' '+H.ho+'<br>'+(H.plan||'')+'</p><ul><li><span>주방 위치</span><b>거실 옆 · 一자 벽면</b></li><li><span>주방 길이</span><b>'+lensOf(st).join(' + ')+' m</b></li><li><span>다음 단계</span><b>담당자 확인 → 방문 실측</b></li></ul><p class="est">정확한 치수와 금액은<b>실측 후 안내드려요</b></p></div></div>']);
   extra.forEach(function(u,i){BP.push(['내 사진 '+(i+1),u,'<div class="bp photo"><div class="im" style="background-image:url('+u+')"><span class="lgt">LIVART</span></div></div>']);});
   document.getElementById('brPages').innerHTML=BP.map(function(p){return p[2];}).join('');
   document.querySelectorAll('#brPages .brQr').forEach(qr);
@@ -2378,6 +2559,9 @@ function drawPh(){document.getElementById('bpList').innerHTML=shots.map(function
   document.querySelectorAll('#bpList button').forEach(function(b){b.addEventListener('click',function(){var i=+b.dataset.i,k=pick.indexOf(i);if(k>-1)pick.splice(k,1);else if(pick.length<6)pick.push(i);drawPh();});});}
 document.getElementById('brPhoto').addEventListener('click',function(){shots=[[window.LIMG.render,'렌더 사진'],[snap(null),'3D 화면'],[snap('top'),'위에서 본 모습'],[snap('front'),'정면']];pick=[];drawPh();document.getElementById('brPh').hidden=false;});
 document.getElementById('bpAdd').addEventListener('click',function(){if(!pick.length){toast('넣을 사진을 골라 주세요');return;}pick.forEach(function(i){extra.push(shots[i][0]);});var at=BP.length;bx('brPh');buildBroch();brGo(at);toast(pick.length+'장을 브로셔에 넣었어요');});
+
+/* 배경 */
+document.getElementById('bgBtn').addEventListener('click',function(){bgRoom=!bgRoom;if(window.__room&&ready)window.__room.visible=bgRoom;scene.background=new T.Color(bgRoom?'#ECECEA':'#E9ECEF');this.classList.toggle('on',bgRoom);this.querySelector('span').textContent=bgRoom?'우리 집':'배경';});
 
 /* ---------- 상담 신청 ---------- */
 function spec(){var H=window.HOME||{};var cs=['sink','faucet','cook','hood','fridge'].filter(function(k){return st[k]>-1;}).length;return [['주소',H.name+' '+H.dong+' '+H.ho],['모델',st.model+' · '+SHAPES[st.shape][0]+(st.island?' + 아일랜드':'')],['도어',doorOf(st)[1]+(st.doorU!==st.door||st.matU!==st.mat?' / 상부 '+doorOf(st,1)[1]:'')],['상판',TOPS[st.topK][st.top][0]],['구성품',COMP.sink.list[st.sink][0]+' 외 '+(cs-1)+'개']];}
