@@ -2198,6 +2198,48 @@ body:not(.is-pro) .pro-only{display:none!important}
 .gate-note{margin:16px 0!important}
 .ph2-main{padding:36px 44px 40px 56px!important}
 @media (max-width:1560px){.ph2-main{padding:32px 32px 32px 44px!important}}
+/* 상담 방법 카드 – 시안 A(세로)/B(좌우) */
+.svc .sv2{display:none!important}
+.svA,.svB{border:1px solid #E6E7EA;border-radius:10px;background:#fff;padding:0 24px}
+.svB{display:none}
+body.sv-b .svA{display:none}body.sv-b .svB{display:block}
+.sa-i{padding:22px 0}
+.sa-i+.sa-i,.sb-i+.sb-i{border-top:1px solid #F0F0F2}
+.sa-h{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.sa-h b,.sb-i b{display:block;font-size:17px;font-weight:600;color:#222;letter-spacing:-.2px}
+.sa-h small,.sb-i small{display:block;margin-top:6px;font-size:14px;color:#777}
+.svA .svbdg,.svB .svbdg{border-radius:4px!important}
+.sa-go,.sb-go{display:flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;font:inherit;font-weight:600;cursor:pointer}
+.sa-go{width:100%;height:52px;margin-top:16px;font-size:16px}
+.sa-go.g,.sb-go.g{border:0;color:#fff;background:linear-gradient(90deg,#5DB4B4,#5E92D4,#6772F4)}
+.sa-go.r,.sb-go.r{border:1px solid #222;background:#fff;color:#222}
+.sa-go:hover svg,.sb-go:hover svg{transform:translateX(2px)}
+.sa-go svg,.sb-go svg{transition:transform .15s}
+.sb-i{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0}
+.sb-i b span{color:#222;margin-right:2px}
+.sb-i i{display:block;margin-top:8px;font-style:normal;font-size:12px;font-weight:600;letter-spacing:.06em;color:#8A8F99}
+.sb-i i.g{color:#5E92D4}
+.sb-go{flex:none;width:132px;height:46px;font-size:15px}
+.sa-go:focus-visible,.sb-go:focus-visible{outline:2px solid #5E92D4;outline-offset:2px}
+.svC{display:flex;flex-direction:column;gap:10px}
+.sc-i{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 22px;border:1px solid #E6E7EA;border-radius:10px;background:#fff}
+.sc-i b{display:block;font-size:17px;font-weight:600;color:#222;letter-spacing:-.2px}
+.sc-i small{display:block;margin-top:6px;font-size:14px;color:#888}
+.sc-go{flex:none;display:flex;align-items:center;justify-content:center;gap:6px;width:120px;height:46px;border-radius:8px;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.sc-go.g{border:0;color:#fff;background:linear-gradient(90deg,#5DB4B4,#5E92D4,#6772F4)}
+.sc-go.r{border:1px solid #222;background:#fff;color:#222}
+.sc-go svg{transition:transform .15s}.sc-go:hover svg{transform:translateX(2px)}
+.sc-go:focus-visible{outline:2px solid #5E92D4;outline-offset:2px}
+/* 상담 카드 – 하나의 카드 + 구분선 */
+.svC{gap:0;border:1px solid #E6E7EA;border-radius:10px;background:#fff;padding:0 22px}
+.sc-i{border:0;border-radius:0;padding:20px 0;background:none}
+.sc-i+.sc-i{border-top:1px solid #F0F0F2}
+.sc-go{width:108px;height:44px;gap:4px;font-size:14.5px}
+.sc-go.r{border:1px solid #222}
+.sc-go svg{width:14px;height:14px}
+.svC{border-radius:12px!important}.sc-go{border-radius:8px!important}
+.svC{border-radius:6px!important;border-color:#E2E3E6!important}.sc-go{border-radius:3px!important;font-weight:500!important;letter-spacing:.01em}.sc-i b{font-weight:600;letter-spacing:-.3px}.sc-i small{color:#8E8E93}
+.sc-go{box-sizing:border-box!important;width:108px!important;height:44px!important;border-radius:3px!important}.sc-go.g{border:1px solid transparent!important;background-clip:padding-box}.sc-i+.sc-i{border-top-color:#F5F5F7!important}
 /* ================= MOBILE (≤600px) ================= */
 .m-only{display:none}
 @media (max-width:600px){
@@ -3166,8 +3208,10 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <div class="choose">
 <div class="opts svc">
 <p class="svc-t">상담 방법을 선택해 주세요</p>
-<div class="sv2"><div class="sv-b"><b>우리집에 설계해보기<em class="svbdg g">AI 설계</em></b><small>매장 방문 없이 3D로 설계하고, 예상 견적까지 바로 확인해요</small></div><button type="button" class="sv-go g" data-open="dimB">비대면 견적 보기</button></div>
-<div class="sv2"><div class="sv-b"><b>간편 견적 신청<em class="svbdg">간편</em></b><small>비대면으로 시안을 보내드려요</small></div><button type="button" class="sv-go r" data-open="dimA">견적 신청</button></div>
+<div class="svC">
+<div class="sc-i"><div><b>우리 집에 설계해보기</b><small>3D 설계 및 예상 견적 확인</small></div><button type="button" class="sc-go g" data-open="dimB">시작하기<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
+<div class="sc-i"><div><b>간편 견적 신청</b><small>비대면으로 시안 받아보기</small></div><button type="button" class="sc-go r" data-open="dimA">신청하기<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
+</div>
 </div>
 </div>
 </section>
