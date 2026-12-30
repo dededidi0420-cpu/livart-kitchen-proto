@@ -1477,6 +1477,18 @@ body.is-pro #renderBtn2{background:linear-gradient(90deg,#5DB4B4,#5E92D4,#6772F4
 .rv-img{padding:0 24px!important;text-align:left!important;display:block!important}
 .rv-img img{display:block;width:100%!important;max-width:none!important;height:auto;max-height:52vh;object-fit:cover;margin:0!important}
 .rv-acts,.rv-f{justify-content:flex-start!important;padding-left:24px!important}
+body.dz-busy .r-rail,body.dz-busy .rl-pop{display:none!important}
+/* 형태 카드 */
+.eshape2 button{padding:22px 6px 18px!important;gap:12px!important}
+.eshape2 button.on{background:#fff!important;border-color:#222!important}
+/* 예상 금액 */
+.ep-r2 b{font-size:24px!important;font-weight:800!important}
+.ep-l2{font-size:13.5px!important;font-weight:500;color:#666!important}
+.ep-n2{display:flex;align-items:center;gap:5px;margin-top:6px!important;font-size:13px!important;font-weight:600;color:#D23C4F!important}
+/* 부위·재질 – 라벨 다음 줄에 선택 */
+.erow2{display:block!important;margin-bottom:16px!important}
+.erow2 .erl2{display:block!important;width:auto!important;margin-bottom:8px;font-size:13.5px!important;font-weight:500;color:#222!important}
+#sec-model .erow2:nth-of-type(2){padding-bottom:18px}
 
 /* 지도에서 찾기 */
 .mp-b{padding-top:0!important;padding-bottom:28px!important}
@@ -2241,6 +2253,16 @@ body.sv-b .svA{display:none}body.sv-b .svB{display:block}
 .svC{border-radius:6px!important;border-color:#E2E3E6!important}.sc-go{border-radius:3px!important;font-weight:500!important;letter-spacing:.01em}.sc-i b{font-weight:600;letter-spacing:-.3px}.sc-i small{color:#8E8E93}
 .sc-go{box-sizing:border-box!important;width:108px!important;height:44px!important;border-radius:3px!important}.sc-go.g{border:1px solid transparent!important;background-clip:padding-box}.sc-i+.sc-i{border-top-color:#F5F5F7!important}
 .svC{border-radius:8px!important}.sc-go{width:124px!important;border-radius:6px!important}
+/* PRO 사이드바 – 여유 있게 */
+.ph2-side{width:104px!important;padding:28px 0 24px!important}
+.ph2-logo{margin-bottom:36px!important;gap:6px!important}
+.ph2-logo b{font-size:13px!important}
+.ph2-logo em{font-size:11px!important;padding:3px 9px!important}
+.ph2-nav{gap:10px!important}
+.ph2-side button{width:76px!important;padding:13px 0 11px!important;gap:7px!important;border-radius:10px!important}
+.ph2-side button svg{width:24px;height:24px}
+.ph2-side button span{font-size:12.5px!important}
+.ph2-side button svg{width:26px!important;height:26px!important}.ph2-side button span{font-size:13px!important}.ph2-side button{width:80px!important;padding:14px 0 12px!important}
 /* ================= MOBILE (≤600px) ================= */
 .m-only{display:none}
 @media (max-width:600px){
@@ -3530,7 +3552,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <nav class="ed-tabs" id="edTabs" aria-label="옵션 분류"></nav>
 <div class="pp-b ed-b" id="edBody"></div>
 <div class="pp-f">
-<div class="ed-price" id="edPriceBox"><div class="ep-r2"><b id="edPrice">약 0만원</b><span class="ep-l2">예상 견적 (VAT 포함)</span><span class="ep-q" tabindex="0" aria-label="예상 견적 안내">?<span class="ep-tt">확정 금액이 아니에요. 실측·현장 조건과 시공 범위에 따라 추가 금액이 발생할 수 있어요.</span></span><span class="ep-d" id="edDiff"></span></div><p class="ep-n2">실측 후 추가 금액이 발생할 수 있어요</p></div>
+<div class="ed-price" id="edPriceBox"><div class="ep-r2"><b id="edPrice">약 0만원</b><span class="ep-l2">예상 견적 (VAT 포함)</span><span class="ep-d" id="edDiff"></span></div><p class="ep-n2"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.8v4M8 11v.2"/></svg>실측 후 추가 금액이 발생할 수 있어요</p></div>
 <div id="edMain">
 <div class="ed-tip2" id="edTip"><span class="t2-ic" aria-hidden="true">✦</span><p>상담 신청 시 <b>전문 상담가</b>가 <b>렌더 이미지</b>를 카카오톡으로 보내드려요</p><button type="button" aria-label="안내 닫기" onclick="this.parentNode.remove()">×</button></div>
 <p class="pro-only ed-prohint">렌더 이미지를 만든 뒤 브로셔로 고객에게 바로 보낼 수 있어요</p><button class="btn-d grad cta rbtn2 pro-only" type="button" id="renderBtn2"><span>렌더 이미지 만들기</span></button>
@@ -4331,7 +4353,7 @@ function buildIn(g,dy,gap){if(!g)return;g.visible=true;g.updateMatrixWorld(true)
   items.forEach(function(it,i){setTimeout(function(){if(!it.vis)return;var c=it.c,t1=performance.now();c.visible=true;c.position.y=it.y0+dy;
     (function f(t){var k=Math.min(1,(t-t1)/520);var s=1.55,e=1+(s+1)*Math.pow(k-1,3)+s*Math.pow(k-1,2);c.position.y=it.y0+dy*(1-e);if(it.gh){it.gh.children.forEach(function(m){m.material.opacity=(m.isLineSegments?0.95:0.10)*(1-k);});}if(k<1)requestAnimationFrame(f);else{c.position.y=it.y0;if(it.gh)gl.remove(it.gh);}})(t1);},380+i*gap);});
 }
-function runLoading(){
+function runLoading(){document.body.classList.add('dz-busy');
   var bar=document.getElementById('ldBar'),pct=document.getElementById('ldPct'),now=document.getElementById('ldNow'),chip=document.getElementById('aiChip'),scan=document.getElementById('aiScan');
   var NOW=['AI가 우리 집 평면도를 분석하고 있어요','벽 길이와 창문 위치를 측정하는 중','L300 하부장 모듈을 배치하는 중','상판과 싱크·쿡탑을 맞추는 중','상부장과 후드를 올리는 중','동선에 맞춰 아일랜드를 놓는 중','어반다크 컬러를 입히고 다듬는 중'];
   var CHIP=['평면도 분석 중','치수 측정 중','하부장 배치 중','상판·가전 배치 중','상부장 배치 중','아일랜드 배치 중','컬러 매칭 중'];
@@ -4352,7 +4374,7 @@ function runLoading(){
   }
   next();
 }
-function finish(){ready=true;if(kitchen&&kitchen.userData.extra)kitchen.userData.extra.visible=true;var ad=document.getElementById('aiDone');ad.classList.remove('on');void ad.offsetWidth;ad.classList.add('on');setTimeout(function(){ad.classList.remove('on');},2600);var pe=document.getElementById('ppEd');pe.classList.remove('enter');void pe.offsetWidth;pe.classList.add('enter');setTimeout(function(){pe.classList.remove('enter');},1400);setTimeout(saveState,50);tab='shape';sub='sink';dr=cp(st);renderEd();showPanel('ed');document.getElementById('dzTools').hidden=false;document.getElementById('renderBtn').hidden=false;}
+function finish(){ready=true;document.body.classList.remove('dz-busy');if(kitchen&&kitchen.userData.extra)kitchen.userData.extra.visible=true;var ad=document.getElementById('aiDone');ad.classList.remove('on');void ad.offsetWidth;ad.classList.add('on');setTimeout(function(){ad.classList.remove('on');},2600);var pe=document.getElementById('ppEd');pe.classList.remove('enter');void pe.offsetWidth;pe.classList.add('enter');setTimeout(function(){pe.classList.remove('enter');},1400);setTimeout(saveState,50);tab='shape';sub='sink';dr=cp(st);renderEd();showPanel('ed');document.getElementById('dzTools').hidden=false;document.getElementById('renderBtn').hidden=false;}
 function reset(){
   ready=false;hl&&(hl.visible=false);
   document.querySelectorAll('#ldSteps li').forEach(function(li,i){li.className='';li.querySelector('.c').textContent=i+1;});
@@ -4360,7 +4382,7 @@ function reset(){
   showPanel('load');
   if(stages.length)stages.forEach(function(s){s.forEach(function(g){g.visible=false;});});if(kitchen&&kitchen.userData.extra)kitchen.userData.extra.visible=false;
 }
-window.openSaved=function(cfg,cust){
+window.openSaved=function(cfg,cust){document.body.classList.remove('dz-busy');
   for(var k in cfg)st[k]=cfg[k];dr=cp(st);
   window.scrollTo(0,0);document.body.classList.add('dz-open');dz.classList.add('show');document.body.style.overflow='hidden';
   if(!started){started=true;build();}else{resize();}
