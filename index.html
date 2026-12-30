@@ -1489,6 +1489,7 @@ body.dz-busy .r-rail,body.dz-busy .rl-pop{display:none!important}
 .erow2{display:block!important;margin-bottom:16px!important}
 .erow2 .erl2{display:block!important;width:auto!important;margin-bottom:8px;font-size:13.5px!important;font-weight:500;color:#222!important}
 #sec-model .erow2:nth-of-type(2){padding-bottom:18px}
+body.is-pro .ed-tip2.pro-tip{display:flex!important}body:not(.is-pro) .pro-tip{display:none!important}
 
 /* 지도에서 찾기 */
 .mp-b{padding-top:0!important;padding-bottom:28px!important}
@@ -3555,7 +3556,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <div class="ed-price" id="edPriceBox"><div class="ep-r2"><b id="edPrice">약 0만원</b><span class="ep-l2">예상 견적 (VAT 포함)</span><span class="ep-d" id="edDiff"></span></div><p class="ep-n2"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.8v4M8 11v.2"/></svg>실측 후 추가 금액이 발생할 수 있어요</p></div>
 <div id="edMain">
 <div class="ed-tip2" id="edTip"><span class="t2-ic" aria-hidden="true">✦</span><p>상담 신청 시 <b>전문 상담가</b>가 <b>렌더 이미지</b>를 카카오톡으로 보내드려요</p><button type="button" aria-label="안내 닫기" onclick="this.parentNode.remove()">×</button></div>
-<p class="pro-only ed-prohint">렌더 이미지를 만든 뒤 브로셔로 고객에게 바로 보낼 수 있어요</p><button class="btn-d grad cta rbtn2 pro-only" type="button" id="renderBtn2"><span>렌더 이미지 만들기</span></button>
+<div class="ed-tip2 pro-tip pro-only"><span class="t2-ic" aria-hidden="true">✦</span><p>렌더 이미지를 만든 뒤 <b>브로셔</b>로 고객에게 바로 보낼 수 있어요</p><button type="button" aria-label="안내 닫기" onclick="this.parentNode.remove()">×</button></div><button class="btn-d grad cta rbtn2 pro-only" type="button" id="renderBtn2"><span>렌더 이미지 만들기</span></button>
 <button class="btn-d grad cta" type="button" id="toConsult" style="margin-top:8px">이 견적으로 상담받기</button>
 </div>
 <p class="ed-hint" id="edHint" hidden></p><div class="ed-dual"><button class="ed-undo" type="button" id="edUndo" hidden>되돌리기</button><button class="btn-d cta ed-apply" type="button" id="edApply" hidden>옵션 변경하기</button></div>
@@ -4398,7 +4399,7 @@ window.openDesign=function(){
   if(!started){started=true;build();}else{resize();}
   reset();setView('full');setTimeout(runLoading,300);
 };
-document.getElementById('dzClose').addEventListener('click',function(){if(window.LOGGED&&ready)toast('설계를 저장했어요. 마이페이지에서 이어서 볼 수 있어요');dz.classList.remove('show');document.body.classList.remove('dz-open');document.body.style.overflow='';});
+document.getElementById('dzClose').addEventListener('click',function(){if(window.LOGGED&&ready)toast(window.PRO?'고객 설계를 저장했어요':'설계를 저장했어요. 마이페이지에서 이어서 볼 수 있어요');dz.classList.remove('show');document.body.classList.remove('dz-open');document.body.style.overflow='';['rview','broch','rdr'].forEach(function(id){var e=document.getElementById(id);if(e)e.hidden=true;});document.body.classList.remove('dz-busy');if(window.PRO&&window.openProHome)window.openProHome();});
 document.getElementById('tipX').addEventListener('click',function(){document.getElementById('dzTip').classList.remove('show');});
 document.querySelectorAll('#dzTools button[data-view]').forEach(function(b){b.addEventListener('click',function(){setView(b.dataset.view);});});
 
